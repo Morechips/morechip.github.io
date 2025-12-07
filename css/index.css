@@ -1,0 +1,126 @@
+/* 首页css */
+/* 有汉字没有被注释掉也会使后面的代码生效 */
+.entry {
+    height: 500px;
+    width: 100%;
+    background-color: #F5F5F5;
+}
+
+.entry .w {
+    height: 100%;
+    background: url(../uploads/banner1.png) no-repeat;
+}
+
+.entry .category {
+    height: 500px;
+    width: 250px;
+    background-color: rgba(0, 0, 0, 0.42);
+}
+
+.entry ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    width: 250px;
+    padding: 0 10px 0 20px;
+    color: #fff;
+}
+
+.entry ul li a {
+    font-size: 14px;
+}
+/* 选中第一个 */
+.entry ul li a:first-child {
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.entry ul li a {
+    color: #fff;
+}
+
+.entry ul li:hover {
+    background-color: #00BE9A;
+}
+
+/* 问题1没有把css分离导致不能直接在已有的标签上加属性（w）， */
+/* 少了个包裹ul的大盒子，一般每个 */
+/* 新鲜好物模块 */
+.box-hd {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 112px;
+}
+
+.box-hd h2 {
+  font-size: 30px;
+}
+
+.box-hd h2 small {
+  font-size: 16px;
+  color: #A1A1A1;
+  margin-left: 30px;
+}
+
+/* #A1A1A1 */
+.box-hd a {
+  font-size: 16px;
+  color: #A1A1A1;
+}
+
+.box-bd ul {
+  display: flex;
+  justify-content: space-between;
+}
+
+.box-bd ul li {
+  width: 304px;
+  height: 404px;
+  background-color: #EEF9F4;
+  text-align: center;
+}
+/* a要转成块级元素把高度设成100%点击范围才能到整个盒子 */
+.box-bd ul li a {
+  display: block;
+  height: 100%;
+}
+
+.box-bd ul li img {
+  width: 304px;
+  height: 304px;
+}
+
+.box-bd ul li .title {
+  margin: 18px 0 15px;
+  font-size: 20px;
+  padding: 0 25px;
+  /* 单行文字溢出显示省略号 */
+  /* 隐藏超出容器宽度的文本内容 */
+  overflow: hidden;
+  /* 在文本溢出时，在末尾显示省略号（...） */
+  /* 要先隐藏在写这个 */
+  text-overflow: ellipsis;
+  /* 不自动换行 */
+  white-space: nowrap;
+}
+
+/* #AA2113 */
+.box-bd ul li .price {
+  font-size: 22px;
+  color: #AA2113;
+}
+
+.box-bd ul li .price small {
+  font-size: 18px;
+}
+/* 人气推荐模块 */
+/* 单独调整bgi就好 */
+.hot .box-bd ul li {
+  background-color: #fff;
+}
+
+.hot {
+  margin-bottom: 60px;
+}
